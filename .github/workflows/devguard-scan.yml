@@ -23,7 +23,7 @@ jobs:
       devguard-token: ${{ secrets.DEVGUARD_TOKEN }}
 
   sast:
-    uses: l3montree-dev/devguard-ci-components/.github/workflows/static-application-security-testing.yml@81815485b35bce4c30f1350d5280d19bfb474249 # v1.17.2
+    uses: l3montree-dev/devguard-ci-components/.github/workflows/static-application-security-testing.yml@99e24eed7cee9cfd69e1edf817eeb648f82b2b2d # v1.19.1
     with:
       devguard-api-url: ${{ vars.DEVGUARD_API_URL }}
       devguard-web-ui: ${{ vars.DEVGUARD_WEB_UI }}
