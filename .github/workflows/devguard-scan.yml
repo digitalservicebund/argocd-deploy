@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   secret-scanning:
-    uses: l3montree-dev/devguard-ci-components/.github/workflows/secret-scanning.yml@23c1d7caebef6b5ca016f583c73e9071a603df34 # v1.16.0
+    uses: l3montree-dev/devguard-ci-components/.github/workflows/secret-scanning.yml@99e24eed7cee9cfd69e1edf817eeb648f82b2b2d # v1.19.1
     with:
       devguard-api-url: ${{ vars.DEVGUARD_API_URL }}
       devguard-web-ui: ${{ vars.DEVGUARD_WEB_UI }}
