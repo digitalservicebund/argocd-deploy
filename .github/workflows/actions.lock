@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/devguard-scan.yml': []
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'digitalservicebund/semantic-release-action@v1.0.2'
+        - 'digitalservicebund/semantic-release-action@v1.0.3'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -23,9 +23,9 @@ dependencies:
         commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
         owner_id: 44036562
         repo_id: 189476904
-    'digitalservicebund/semantic-release-action@v1.0.2':
-        ref: 'v1.0.2'
-        commit: 'sha1-bbaf4074ec1729ce4a2f7be645a845cc4c7b2105'
+    'digitalservicebund/semantic-release-action@v1.0.3':
+        ref: 'v1.0.3'
+        commit: 'sha1-e2804a91a7942ecc15e56c185541f26920d6a056'
         owner_id: 72971514
         repo_id: 1375828617
         uses:
